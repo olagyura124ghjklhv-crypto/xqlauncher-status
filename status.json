@@ -1,10 +1,6 @@
 {
-  "blocked": {
-    "d2b35a2528c6c5a72b9be32b62edfc7688a61fc1c157a73a15b120387a44c965": {
-      "at": 1796995817
-    }
-  },
-  "updated_at": 1796995889,
+  "blocked": {},
+  "updated_at": 1796995908,
   "maintenance": false,
   "message": "Будь ласка, зачекайте його відновлення."
 }
